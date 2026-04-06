@@ -6,7 +6,7 @@ class Program
     static void Main(string[] args)
     {
         Console.WriteLine("==========================");
-        Console.WriteLine("      WORD REVERSER       ");
+        Console.WriteLine("      WORD REVERSER v2.0       ");
         Console.WriteLine("==========================\n");
 
         string answer = "yes";
