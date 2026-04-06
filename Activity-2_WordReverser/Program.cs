@@ -22,6 +22,7 @@ class Program
             string reversed = new string(letters);
 
             Console.WriteLine("Reversed: " + reversed);
+            Consoloe.WriteLine("Character count: " + input.Length); //added character count
             Console.WriteLine();
 
             Console.Write("Try another one? (yes/no): ");
