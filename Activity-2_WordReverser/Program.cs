@@ -21,9 +21,13 @@ class Program
             Array.Reverse(letters);
             string reversed = new string(letters);
 
+            // Count the number of words
+            int wordCount = input.Split(' ').Length; // added word count
+
             Console.WriteLine("Reversed: " + reversed);
             Console.WriteLine("Reversed (UPPERCASE): " + reversed.ToUpper()); // added uppercase
             Console.WriteLine("Character count: " + input.Length); //added character count
+            Console.WriteLine("Word count: " + wordCount); // added word count display
             Console.WriteLine();
 
             Console.Write("Try another one? (yes/no): ");
