@@ -22,6 +22,7 @@ class Program
             string reversed = new string(letters);
 
             Console.WriteLine("Reversed: " + reversed);
+            Console.WriteLine("Reversed (UPPERCASE): " + reversed.ToUpper()); // added uppercase
             Console.WriteLine("Character count: " + input.Length); //added character count
             Console.WriteLine();
 
